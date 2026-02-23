@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Uploads
+temp_uploads/
+
+# Environment
+.env
+
+# Node
+dashboard/node_modules/
+dashboard/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio test files
+*.wav
+*.mp3
+*.ogg
+*.mp4
